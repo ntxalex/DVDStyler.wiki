@@ -19,3 +19,4 @@ If you have a question that is not answered, please visit the [DVDStyler forum](
 
 - [How to Install DVDStyler in Linux](InstallInLinux.md)
 - [Starting DVDStyler on Mac Catalina](StartingOnMacCatalina.md)
+- [Building DVDStyler from Source](BuildingDVDStylerfromSource)
