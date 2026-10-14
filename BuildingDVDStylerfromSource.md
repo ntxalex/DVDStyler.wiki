@@ -11,7 +11,9 @@ For macOS you have two choices for dependency management: Homebrew or MacPorts. 
 Currently the MacPorts setup is broken - only the Homebrew proces will yield a successful build. 
 
 [Homebrew build instructions](BUILD-MACOS-HOMEBREW)
+
 [MacPorts build instructions](BUILD-MACOS-MACPORTS)
+
 ## Windows
  [Windows build instructions](BUILD-WINDOWS)
 ## Linux
